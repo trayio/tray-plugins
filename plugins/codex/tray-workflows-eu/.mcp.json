@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tray-eu": {
+      "url": "https://api.eu1.tray.io/mcp"
+    }
+  }
+}

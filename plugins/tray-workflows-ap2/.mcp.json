@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tray": {
+      "type": "http",
+      "url": "https://api.ap2.tray.io/mcp"
+    }
+  }
+}

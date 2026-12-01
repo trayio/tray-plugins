@@ -28,10 +28,23 @@ It's the same Tray domain knowledge as the Claude Code plugin, repackaged for Co
 
 ```bash
 codex plugin marketplace add trayio/tray-plugins
-codex            # then run /plugins to install "tray-workflows"
+codex            # then run /plugins and install the Tray workflows plugin for your region
 ```
 
-This bundles and registers the skills, the `tray-researcher` subagent, and the remote `tray` MCP server — no scripts, no files copied into your home directory by us. Because the Tray server is **remote (HTTP) and OAuth-based**, after install run `codex mcp login tray` (see [Authorize](#authorize)).
+Tray runs in four regions, each with its own sign-in, and Codex plugins can't take per-user settings — so the region is chosen by **which plugin you install**:
+
+| Your workspace's region | Plugin | MCP server name | Endpoint |
+|---|---|---|---|
+| US | `tray-workflows` | `tray` | `https://api.tray.io/mcp` |
+| EU | `tray-workflows-eu` | `tray-eu` | `https://api.eu1.tray.io/mcp` |
+| APAC (ap1) | `tray-workflows-ap1` | `tray-ap1` | `https://api.ap1.tray.io/mcp` |
+| APAC (ap2) | `tray-workflows-ap2` | `tray-ap2` | `https://api.ap2.tray.io/mcp` |
+
+Not sure which? The hostname you use to open Tray in the browser contains `eu1`, `ap1`, or `ap2` for those regions; otherwise you're in the US.
+
+Each plugin bundles the same skills and the remote MCP server for its region — no scripts, no files copied into your home directory by us. Because the server is **remote (HTTP) and OAuth-based**, Codex opens the sign-in for your region as soon as the plugin is installed (see [Authorize](#authorize)). Most people need one plugin. If you work in more than one region you can install more than one: each has its own server name and its own sign-in, so say which region you mean when you ask for a change.
+
+Codex does not load subagents from a plugin. To use the optional `tray-researcher` subagent, copy `plugins/codex/tray-workflows/agents/tray-researcher.toml` into `~/.codex/agents/` (for a regional plugin, copy the file from that plugin's folder). Without it, the `research-connector` skill does the same job inline.
 
 ### Option B — Manual (older Codex builds)
 
@@ -41,6 +54,8 @@ This bundles and registers the skills, the `tray-researcher` subagent, and the r
    [mcp_servers.tray]
    url = "https://api.tray.io/mcp"
    ```
+
+   Use your region's endpoint if your workspace is outside the US (EU `https://api.eu1.tray.io/mcp`, APAC `https://api.ap1.tray.io/mcp` or `https://api.ap2.tray.io/mcp`).
 
    If `codex mcp list` doesn't show `tray`, your Codex build may gate HTTP MCP behind a flag — add `[features]\nexperimental_use_rmcp_client = true` and restart. (Try without it first.)
 
@@ -52,11 +67,13 @@ This bundles and registers the skills, the `tray-researcher` subagent, and the r
 
 ## Authorize
 
-The Tray MCP server uses OAuth2 (PKCE) — sign in once:
+The Tray MCP server uses OAuth2 (PKCE). Installing the plugin opens the sign-in for its region automatically. To sign in again later:
 
 ```bash
 codex mcp login tray
 ```
+
+For a regional plugin, use its server name: `tray-eu`, `tray-ap1` or `tray-ap2`.
 
 Your browser opens to authorize. After that, Codex manages tokens automatically. There are no API tokens to create or manage manually.
 
@@ -68,7 +85,7 @@ Start a new Codex session in a project that has the Tray instructions, then desc
 Build a workflow that syncs new Salesforce leads to Slack
 ```
 
-Codex will load the `build-workflow` skill, plan the workflow, research the connectors it needs (via the `tray-researcher` subagent), build the steps, and validate the result before anything runs.
+Codex will load the `build-workflow` skill, plan the workflow, research the connectors it needs (with the `research-connector` skill, or the `tray-researcher` subagent if you installed it), build the steps, and validate the result before anything runs.
 
 ## What's in the Codex bundle
 
@@ -80,7 +97,7 @@ tray-plugins/
 ├── AGENTS.md                         # Tray instructions block (copy into ~/.codex/AGENTS.md)
 ├── examples/config.toml              # manual MCP server snippet (Option B)
 ├── .agents/plugins/marketplace.json  # Codex marketplace catalog (Option A)
-└── plugins/codex/tray-workflows/
+└── plugins/codex/tray-workflows/     # US bundle (canonical); -eu, -ap1, -ap2 are generated copies
     ├── .codex-plugin/plugin.json     # Codex plugin manifest
     ├── .mcp.json                     # plugin MCP server definition
     ├── agents/tray-researcher.toml   # connector-research subagent

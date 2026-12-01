@@ -40,6 +40,8 @@ This adds the Tray plugin catalog to Claude Code.
 
 This installs the plugin.
 
+`tray-workflows` connects to Tray's US region. Tray's regions are separate, each with its own sign-in, so if your workspace is elsewhere install the plugin for your region instead: `tray-workflows-eu@tray-plugins` (EU), `tray-workflows-ap1@tray-plugins` or `tray-workflows-ap2@tray-plugins` (APAC). Not sure which? The hostname you use to open Tray in the browser contains `eu1`, `ap1`, or `ap2` for those regions; otherwise you're in the US. Install one region's plugin per project unless you mean to work across regions.
+
 **3. Reload plugins**
 
 After installation completes, run:

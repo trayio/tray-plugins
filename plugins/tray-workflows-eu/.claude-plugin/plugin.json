@@ -1,0 +1,29 @@
+{
+  "name": "tray-workflows-eu",
+  "displayName": "Tray workflows (EU)",
+  "version": "2.1.0",
+  "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. For Tray workspaces in the EU region.",
+  "author": {
+    "name": "Tray.ai",
+    "email": "support@tray.ai"
+  },
+  "homepage": "https://tray.ai/platform/ai-development/tray-headless/",
+  "repository": "https://github.com/trayio/tray-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "tray",
+    "headless",
+    "workflow",
+    "integration",
+    "automation",
+    "iPaaS",
+    "mcp",
+    "connectors",
+    "eu"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://tray.ai/legal/privacy-policy/",
+  "termsOfServiceUrl": "https://tray.ai/legal/msa/",
+  "documentationUrl": "https://tray.ai/documentation/platform/tray-headless/headless-for-claude-code",
+  "supportUrl": "https://support.tray.ai/hc/en-us"
+}

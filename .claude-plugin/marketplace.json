@@ -5,22 +5,99 @@
     "email": "support@tray.ai"
   },
   "metadata": {
-    "description": "Tray Headless — the full Tray platform, in your AI IDE. Official Tray.ai plugins for Claude Code.",
-    "pluginRoot": "./plugins"
+    "description": "Tray Headless — the full Tray platform, in your AI IDE. Official Tray.ai plugins for Claude Code."
   },
   "plugins": [
     {
       "name": "tray-workflows",
       "source": "./plugins/tray-workflows",
-      "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE.",
-      "version": "2.0.1",
+      "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. US region — install the plugin that matches your Tray workspace's region.",
+      "version": "2.1.0",
       "author": {
         "name": "Tray.ai"
       },
       "homepage": "https://tray.ai/platform/ai-development/tray-headless/",
       "repository": "https://github.com/trayio/tray-plugins",
       "license": "Apache-2.0",
-      "keywords": ["tray", "headless", "workflow", "integration", "automation", "iPaaS", "mcp", "connectors"]
+      "keywords": [
+        "tray",
+        "headless",
+        "workflow",
+        "integration",
+        "automation",
+        "iPaaS",
+        "mcp",
+        "connectors"
+      ]
+    },
+    {
+      "name": "tray-workflows-eu",
+      "source": "./plugins/tray-workflows-eu",
+      "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. EU region — install the plugin that matches your Tray workspace's region.",
+      "version": "2.1.0",
+      "author": {
+        "name": "Tray.ai"
+      },
+      "homepage": "https://tray.ai/platform/ai-development/tray-headless/",
+      "repository": "https://github.com/trayio/tray-plugins",
+      "license": "Apache-2.0",
+      "keywords": [
+        "tray",
+        "headless",
+        "workflow",
+        "integration",
+        "automation",
+        "iPaaS",
+        "mcp",
+        "connectors",
+        "eu"
+      ]
+    },
+    {
+      "name": "tray-workflows-ap1",
+      "source": "./plugins/tray-workflows-ap1",
+      "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. APAC (ap1) region — install the plugin that matches your Tray workspace's region.",
+      "version": "2.1.0",
+      "author": {
+        "name": "Tray.ai"
+      },
+      "homepage": "https://tray.ai/platform/ai-development/tray-headless/",
+      "repository": "https://github.com/trayio/tray-plugins",
+      "license": "Apache-2.0",
+      "keywords": [
+        "tray",
+        "headless",
+        "workflow",
+        "integration",
+        "automation",
+        "iPaaS",
+        "mcp",
+        "connectors",
+        "ap1"
+      ]
+    },
+    {
+      "name": "tray-workflows-ap2",
+      "source": "./plugins/tray-workflows-ap2",
+      "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. APAC (ap2) region — install the plugin that matches your Tray workspace's region.",
+      "version": "2.1.0",
+      "author": {
+        "name": "Tray.ai"
+      },
+      "homepage": "https://tray.ai/platform/ai-development/tray-headless/",
+      "repository": "https://github.com/trayio/tray-plugins",
+      "license": "Apache-2.0",
+      "keywords": [
+        "tray",
+        "headless",
+        "workflow",
+        "integration",
+        "automation",
+        "iPaaS",
+        "mcp",
+        "connectors",
+        "ap2"
+      ]
     }
   ]
 }

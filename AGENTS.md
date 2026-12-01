@@ -19,7 +19,9 @@ The `tray` server (configured in `~/.codex/config.toml`) exposes the workflow to
 `get_workflow_step_detail`, and more. Codex namespaces them to the `tray` server.
 
 If a Tray tool errors with an auth/permission failure, the user likely needs to
-sign in: `codex mcp login tray`. **The server acts in the workspace as the signed-in
+sign in: `codex mcp login tray` (the server is named `tray-eu`, `tray-ap1` or `tray-ap2` in a regional plugin). If it says the workspace or account can't be found, they
+may have installed the plugin for the wrong region (US / EU / APAC) — tell them to
+install the plugin that matches their workspace: `tray-workflows` (US), `tray-workflows-eu`, `tray-workflows-ap1` or `tray-workflows-ap2`. **The server acts in the workspace as the signed-in
 user** — it can create, modify, and delete projects, workflows, and auths, and run
 workflows with real side effects. Always confirm before firing a workflow.
 

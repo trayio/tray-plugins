@@ -1,5 +1,7 @@
 {
-  "tray": {
-    "url": "https://api.tray.io/mcp"
+  "mcpServers": {
+    "tray": {
+      "url": "https://api.tray.io/mcp"
+    }
   }
 }
