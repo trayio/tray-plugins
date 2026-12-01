@@ -1,0 +1,50 @@
+{
+  "name": "tray-workflows-eu",
+  "version": "2.1.0",
+  "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving Codex. For Tray workspaces in the EU region.",
+  "author": {
+    "name": "Tray.ai",
+    "email": "support@tray.ai"
+  },
+  "homepage": "https://tray.ai/platform/ai-development/tray-headless/",
+  "repository": "https://github.com/trayio/tray-plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "tray",
+    "headless",
+    "workflow",
+    "integration",
+    "automation",
+    "iPaaS",
+    "mcp",
+    "connectors",
+    "codex",
+    "eu"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Tray workflows (EU)",
+    "shortDescription": "Build and run Tray workflows",
+    "longDescription": "Build, modify, validate, and debug Tray workflows from Codex. Research connectors, configure auth, and inspect executions through Tray MCP.",
+    "developerName": "Tray.ai",
+    "category": "Productivity",
+    "capabilities": [
+      "Workflow building",
+      "Connector research",
+      "Validation",
+      "Debugging"
+    ],
+    "websiteURL": "https://tray.ai/platform/ai-development/tray-headless/",
+    "privacyPolicyURL": "https://tray.ai/legal/privacy-policy/",
+    "termsOfServiceURL": "https://tray.ai/legal/msa/",
+    "supportURL": "https://support.tray.ai/hc/en-us",
+    "defaultPrompt": [
+      "Build a workflow that syncs new Salesforce leads to Slack",
+      "Research the Slack connector before I build"
+    ],
+    "brandColor": "#4A54F5",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

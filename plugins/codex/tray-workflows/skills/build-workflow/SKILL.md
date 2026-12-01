@@ -254,7 +254,7 @@ If a workflow has more than ~15 steps, split into 2 batched calls to stay safely
 
 ### 3e. Configure step properties (if not set during add) — or fix N steps from one round of validator errors
 
-Use `update_workflow_steps` with an array of `{step_name, properties, operation?, auth_id?, error_handling?}` entries. Pass one entry for a single update; pass many to fix several steps in one round-trip. The `properties` object on each entry is the FULL replacement (not a merge/patch).
+Use `update_workflow_steps` with an array of `{step_name, properties, operation?, auth_id?, error_handling?}` entries. Send one entry for a single update, or several entries to fix several steps in one round-trip. The `properties` object on each entry is the FULL replacement (not a merge/patch).
 
 `update_workflow_steps` can also **swap the operation** on an existing step — useful when modifying a workflow in place rather than removing and re-adding. Set `operation` to the new op name on the same connector and the new properties are validated against the new operation's schema before the call goes out. Connector + version cannot change — remove and re-add the step to switch connectors. When an operation is swapped, the cached `output_schema` is dropped so any downstream jsonpath references are re-resolved against the new operation's outputs.
 

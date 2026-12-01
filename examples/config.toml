@@ -9,6 +9,18 @@
 [mcp_servers.tray]
 url = "https://api.tray.io/mcp"
 
+# --- Regions -----------------------------------------------------------------
+# Use the endpoint for your workspace's region (the default above is US):
+#
+#   US          https://api.tray.io/mcp
+#   EU          https://api.eu1.tray.io/mcp
+#   APAC (ap1)  https://api.ap1.tray.io/mcp
+#   APAC (ap2)  https://api.ap2.tray.io/mcp
+#
+# Marketplace users don't need this block: install the plugin for your region
+# (tray-workflows, tray-workflows-eu, tray-workflows-ap1, tray-workflows-ap2)
+# instead. If you do add one, it takes precedence over the plugin's bundled server.
+
 # --- If the server is not detected on your Codex version ---------------------
 # Some Codex releases gate remote/HTTP MCP transport behind an experimental
 # feature flag. If `codex mcp list` does not show `tray`, add this near the top
