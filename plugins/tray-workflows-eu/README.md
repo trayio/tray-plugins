@@ -1,4 +1,4 @@
-# Tray workflows for Claude Code (EU)
+# Tray iPaaS for Claude Code (EU)
 
 Build, modify, and manage [Tray.ai](https://tray.ai) workflows in natural language, right inside Claude Code.
 
