@@ -28,7 +28,7 @@ It's the same Tray domain knowledge as the Claude Code plugin, repackaged for Co
 
 ```bash
 codex plugin marketplace add trayio/tray-plugins
-codex            # then run /plugins and install the Tray workflows plugin for your region
+codex            # then run /plugins and install the Tray iPaaS plugin for your region
 ```
 
 Tray runs in four regions, each with its own sign-in, and Codex plugins can't take per-user settings — so the region is chosen by **which plugin you install**:

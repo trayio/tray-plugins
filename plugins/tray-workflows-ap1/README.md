@@ -1,4 +1,4 @@
-# Tray workflows for Claude Code (APAC ap1)
+# Tray iPaaS for Claude Code (APAC ap1)
 
 Build, modify, and manage [Tray.ai](https://tray.ai) workflows in natural language, right inside Claude Code.
 

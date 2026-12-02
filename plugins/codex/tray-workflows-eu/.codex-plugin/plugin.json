@@ -1,6 +1,6 @@
 {
   "name": "tray-workflows-eu",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving Codex. For Tray workspaces in the EU region.",
   "author": {
     "name": "Tray.ai",
@@ -24,7 +24,7 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Tray workflows (EU)",
+    "displayName": "Tray iPaaS (EU)",
     "shortDescription": "Build and run Tray workflows",
     "longDescription": "Build, modify, validate, and debug Tray workflows from Codex. Research connectors, configure auth, and inspect executions through Tray MCP.",
     "developerName": "Tray.ai",

@@ -12,7 +12,7 @@
       "name": "tray-workflows",
       "source": "./plugins/tray-workflows",
       "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. US region — install the plugin that matches your Tray workspace's region.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": {
         "name": "Tray.ai"
       },
@@ -34,7 +34,7 @@
       "name": "tray-workflows-eu",
       "source": "./plugins/tray-workflows-eu",
       "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. EU region — install the plugin that matches your Tray workspace's region.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": {
         "name": "Tray.ai"
       },
@@ -57,7 +57,7 @@
       "name": "tray-workflows-ap1",
       "source": "./plugins/tray-workflows-ap1",
       "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. APAC (ap1) region — install the plugin that matches your Tray workspace's region.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": {
         "name": "Tray.ai"
       },
@@ -80,7 +80,7 @@
       "name": "tray-workflows-ap2",
       "source": "./plugins/tray-workflows-ap2",
       "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. APAC (ap2) region — install the plugin that matches your Tray workspace's region.",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "author": {
         "name": "Tray.ai"
       },

@@ -3,6 +3,12 @@
 All notable changes to the tray-workflows plugin are documented here.
 This project follows Semantic Versioning.
 
+## [2.1.1] — 2026-12-01
+
+### Changed
+
+- **The plugin's display name is now "Tray iPaaS".** This is the label shown in plugin lists and in the Anthropic plugin directory (regional plugins show, for example, "Tray iPaaS (EU)"). The install name stays `tray-workflows`, so install commands, skill commands, tool names, and permission rules are unchanged, and there is nothing to do when you update.
+
 ## [2.1.0] — 2026-12-01
 
 Regional plugins, plus manifest metadata for the Anthropic plugin directory.

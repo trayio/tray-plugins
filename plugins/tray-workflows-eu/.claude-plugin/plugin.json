@@ -1,7 +1,7 @@
 {
   "name": "tray-workflows-eu",
-  "displayName": "Tray workflows (EU)",
-  "version": "2.1.0",
+  "displayName": "Tray iPaaS (EU)",
+  "version": "2.1.1",
   "description": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. For Tray workspaces in the EU region.",
   "author": {
     "name": "Tray.ai",
